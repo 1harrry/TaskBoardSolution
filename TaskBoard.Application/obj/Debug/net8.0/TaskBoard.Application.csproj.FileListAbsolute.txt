@@ -1,0 +1,15 @@
+D:\Task\TaskBoardSolution\TaskBoard.Application\bin\Debug\net8.0\TaskBoard.Application.deps.json
+D:\Task\TaskBoardSolution\TaskBoard.Application\bin\Debug\net8.0\TaskBoard.Application.dll
+D:\Task\TaskBoardSolution\TaskBoard.Application\bin\Debug\net8.0\TaskBoard.Application.pdb
+D:\Task\TaskBoardSolution\TaskBoard.Application\bin\Debug\net8.0\TaskBoard.Domain.dll
+D:\Task\TaskBoardSolution\TaskBoard.Application\bin\Debug\net8.0\TaskBoard.Domain.pdb
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.csproj.AssemblyReference.cache
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.AssemblyInfoInputs.cache
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.AssemblyInfo.cs
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.csproj.CoreCompileInputs.cache
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoar.1B47CDC4.Up2Date
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.dll
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\refint\TaskBoard.Application.dll
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\TaskBoard.Application.pdb
+D:\Task\TaskBoardSolution\TaskBoard.Application\obj\Debug\net8.0\ref\TaskBoard.Application.dll

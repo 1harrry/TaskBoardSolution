@@ -1,0 +1,11 @@
+D:\Task\TaskBoardSolution\TaskBoard.Domain\bin\Debug\net8.0\TaskBoard.Domain.deps.json
+D:\Task\TaskBoardSolution\TaskBoard.Domain\bin\Debug\net8.0\TaskBoard.Domain.dll
+D:\Task\TaskBoardSolution\TaskBoard.Domain\bin\Debug\net8.0\TaskBoard.Domain.pdb
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\TaskBoard.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\TaskBoard.Domain.AssemblyInfoInputs.cache
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\TaskBoard.Domain.AssemblyInfo.cs
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\TaskBoard.Domain.csproj.CoreCompileInputs.cache
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\TaskBoard.Domain.dll
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\refint\TaskBoard.Domain.dll
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\TaskBoard.Domain.pdb
+D:\Task\TaskBoardSolution\TaskBoard.Domain\obj\Debug\net8.0\ref\TaskBoard.Domain.dll
