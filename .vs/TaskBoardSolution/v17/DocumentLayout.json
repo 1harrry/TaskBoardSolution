@@ -3,40 +3,60 @@
   "WorkspaceRootPath": "D:\\Task\\TaskBoardSolution\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|D:\\Task\\TaskBoardSolution\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|Solution Items{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\dtos\\updatetaskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\dtos\\updatetaskstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177A2895-9EC4-427D-B4A7-E3C4E815CA6F}|TaskBoard.Domain\\TaskBoard.Domain.csproj|d:\\task\\taskboardsolution\\taskboard.domain\\enums\\taskitemstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177A2895-9EC4-427D-B4A7-E3C4E815CA6F}|TaskBoard.Domain\\TaskBoard.Domain.csproj|solutionrelative:taskboard.domain\\enums\\taskitemstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|d:\\task\\taskboardsolution\\taskboard.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|solutionrelative:taskboard.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\taskboard.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\taskboard.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A06B65F-DA65-4514-BEA2-63B289384B36}|TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj|d:\\task\\taskboardsolution\\taskboard.infrastructure\\taskboard.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2A06B65F-DA65-4514-BEA2-63B289384B36}|TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj|solutionrelative:taskboard.infrastructure\\taskboard.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|d:\\task\\taskboardsolution\\taskboard.api\\taskboard.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|solutionrelative:taskboard.api\\taskboard.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|d:\\task\\taskboardsolution\\taskboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|solutionrelative:taskboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|d:\\task\\taskboardsolution\\taskboard.api\\middleware\\validationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2FE57DB-3559-4CF2-889F-F9F23D3F50B6}|TaskBoard.API\\TaskBoard.API.csproj|solutionrelative:taskboard.api\\middleware\\validationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\validators\\updatetaskdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\validators\\updatetaskdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\interfaces\\itaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\validators\\createtaskdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\validators\\createtaskdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A06B65F-DA65-4514-BEA2-63B289384B36}|TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj|d:\\task\\taskboardsolution\\taskboard.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A06B65F-DA65-4514-BEA2-63B289384B36}|TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj|solutionrelative:taskboard.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\validators\\updatetaskdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\validators\\updatetaskdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\interfaces\\itaskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\dtos\\taskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\services\\taskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\dtos\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\dtos\\updatetaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2A06B65F-DA65-4514-BEA2-63B289384B36}|TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj|d:\\task\\taskboardsolution\\taskboard.infrastructure\\data\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2A06B65F-DA65-4514-BEA2-63B289384B36}|TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj|solutionrelative:taskboard.infrastructure\\data\\taskdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|d:\\task\\taskboardsolution\\taskboard.application\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{048BAFCA-55F8-4811-AC16-6250415255FA}|TaskBoard.Application\\TaskBoard.Application.csproj|solutionrelative:taskboard.application\\dtos\\createtaskdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,110 +66,97 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\README.md",
-              "RelativeDocumentMoniker": "README.md",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\README.md",
-              "RelativeToolTip": "README.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-03-08T07:30:16.728Z",
+              "DocumentIndex": 1,
+              "Title": "TaskItemStatus.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Domain\\Enums\\TaskItemStatus.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Domain\\Enums\\TaskItemStatus.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Domain\\Enums\\TaskItemStatus.cs",
+              "RelativeToolTip": "TaskBoard.Domain\\Enums\\TaskItemStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:50:43.617Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ValidationMiddleware.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Middleware\\ValidationMiddleware.cs",
-              "RelativeDocumentMoniker": "TaskBoard.API\\Middleware\\ValidationMiddleware.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Middleware\\ValidationMiddleware.cs",
-              "RelativeToolTip": "TaskBoard.API\\Middleware\\ValidationMiddleware.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAkwCAAAAABAAAAAAAAAA==",
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "TaskBoard.API\\Controllers\\TasksController.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "TaskBoard.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwEcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:15:45.07Z",
+              "WhenOpened": "2026-03-08T08:48:20.061Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "UpdateTaskDtoValidator.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
-              "RelativeDocumentMoniker": "TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
-              "RelativeToolTip": "TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAgwA0AAABSAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:09:57.898Z",
+              "Title": "TaskBoard.Application",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\TaskBoard.Application.csproj",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\TaskBoard.Application.csproj",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\TaskBoard.Application.csproj",
+              "RelativeToolTip": "TaskBoard.Application\\TaskBoard.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T08:46:27.294Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CreateTaskDtoValidator.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
-              "RelativeDocumentMoniker": "TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
-              "RelativeToolTip": "TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:09:24.625Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Program.cs",
-              "RelativeDocumentMoniker": "TaskBoard.API\\Program.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Program.cs",
-              "RelativeToolTip": "TaskBoard.API\\Program.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAUwDcAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:05:10.978Z",
+              "Title": "TaskBoard.Infrastructure",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj",
+              "RelativeToolTip": "TaskBoard.Infrastructure\\TaskBoard.Infrastructure.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T08:44:19.02Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "TaskRepository.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Infrastructure\\Repositories\\TaskRepository.cs",
-              "RelativeDocumentMoniker": "TaskBoard.Infrastructure\\Repositories\\TaskRepository.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Infrastructure\\Repositories\\TaskRepository.cs",
-              "RelativeToolTip": "TaskBoard.Infrastructure\\Repositories\\TaskRepository.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAuwDEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:04:38.333Z",
+              "Title": "TaskBoard.API",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\TaskBoard.API.csproj",
+              "RelativeDocumentMoniker": "TaskBoard.API\\TaskBoard.API.csproj",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\TaskBoard.API.csproj",
+              "RelativeToolTip": "TaskBoard.API\\TaskBoard.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-08T08:43:59.652Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "ITaskRepository.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Interfaces\\ITaskRepository.cs",
-              "RelativeDocumentMoniker": "TaskBoard.Application\\Interfaces\\ITaskRepository.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Interfaces\\ITaskRepository.cs",
-              "RelativeToolTip": "TaskBoard.Application\\Interfaces\\ITaskRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Program.cs",
+              "RelativeDocumentMoniker": "TaskBoard.API\\Program.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.API\\Program.cs",
+              "RelativeToolTip": "TaskBoard.API\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:04:21.608Z",
+              "WhenOpened": "2026-03-08T08:36:36.731Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "TaskDbContext.cs",
-              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Infrastructure\\Data\\TaskDbContext.cs",
-              "RelativeDocumentMoniker": "TaskBoard.Infrastructure\\Data\\TaskDbContext.cs",
-              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Infrastructure\\Data\\TaskDbContext.cs",
-              "RelativeToolTip": "TaskBoard.Infrastructure\\Data\\TaskDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "ITaskService.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Interfaces\\ITaskService.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\Interfaces\\ITaskService.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Interfaces\\ITaskService.cs",
+              "RelativeToolTip": "TaskBoard.Application\\Interfaces\\ITaskService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:03:58.419Z",
+              "WhenOpened": "2026-03-08T08:32:46.863Z",
               "EditorCaption": ""
             },
             {
@@ -160,9 +167,87 @@
               "RelativeDocumentMoniker": "TaskBoard.Application\\Services\\TaskService.cs",
               "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Services\\TaskService.cs",
               "RelativeToolTip": "TaskBoard.Application\\Services\\TaskService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBMAAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-08T07:03:55.366Z",
+              "WhenOpened": "2026-03-08T08:32:31.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateTaskDtoValidator.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
+              "RelativeToolTip": "TaskBoard.Application\\Validators\\CreateTaskDtoValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:32:18.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateTaskDtoValidator.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
+              "RelativeToolTip": "TaskBoard.Application\\Validators\\UpdateTaskDtoValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:31:59.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskDto.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\TaskDto.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\DTOs\\TaskDto.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\TaskDto.cs",
+              "RelativeToolTip": "TaskBoard.Application\\DTOs\\TaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:31:37.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateTaskStatusDto.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\UpdateTaskStatusDto.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\DTOs\\UpdateTaskStatusDto.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\UpdateTaskStatusDto.cs",
+              "RelativeToolTip": "TaskBoard.Application\\DTOs\\UpdateTaskStatusDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAvwA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:30:58.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdateTaskDto.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\UpdateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\DTOs\\UpdateTaskDto.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\UpdateTaskDto.cs",
+              "RelativeToolTip": "TaskBoard.Application\\DTOs\\UpdateTaskDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:30:49.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateTaskDto.cs",
+              "DocumentMoniker": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\CreateTaskDto.cs",
+              "RelativeDocumentMoniker": "TaskBoard.Application\\DTOs\\CreateTaskDto.cs",
+              "ToolTip": "D:\\Task\\TaskBoardSolution\\TaskBoard.Application\\DTOs\\CreateTaskDto.cs",
+              "RelativeToolTip": "TaskBoard.Application\\DTOs\\CreateTaskDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T08:30:47.213Z",
               "EditorCaption": ""
             }
           ]
